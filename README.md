@@ -1,36 +1,35 @@
 # わたしキャリア (Watashi Career)
 
-Website giới thiệu về dịch vụ tư vấn nghề nghiệp và đào tạo kỹ năng.
+キャリア相談サービスとスキル研修に関する情報を紹介するウェブサイトです。
 
-## Tính năng
+## 主な機能
 
-- Trang chủ với thông tin dịch vụ
-- Các khóa học lập trình, web design, và hỗ trợ
-- Thông tin về con đường sự nghiệp
-- Câu chuyện thành công của khách hàng
+- サービス情報を掲載したトップページ
+- プログラミング、Web デザイン、サポートに関する各コース
+- キャリアパスに関する情報
+- お客様の成功事例
 
-## Cấu trúc dự án
+## プロジェクト構成
 
 ```
 わたしキャリア/
-├── index.html              # Trang chủ
-├── courses-programming.html # Khóa học lập trình
-├── courses-web.html        # Khóa học web design
-├── courses-support.html    # Khóa học hỗ trợ
+├── index.html               # トップページ
+├── courses-programming.html # プログラミングコース
+├── courses-web.html         # Webデザインコース
+├── courses-support.html     # サポートコース
 ├── assets/
-│   ├── css/               # Stylesheets
-│   ├── js/                # JavaScript
-│   └── images/            # Hình ảnh
-└── README.md              # File này
-```
-
+│   ├── css/                 # スタイルシート
+│   ├── js/                  # JavaScript
+│   └── images/              # 画像
+└── README.md                # 本ファイル
 ## GitHub Pages
 
-Website được host trên GitHub Pages tại: https://yuigakusai.github.io/watashicareer
+このウェブサイトは GitHub Pages でホストされています: https://yuigakusai.github.io/watashicareer
 
-## Công nghệ sử dụng
+## 使用技術
 
 - HTML5
 - CSS3
 - JavaScript
-- Responsive Design
+- レスポンシブデザイン
+```
